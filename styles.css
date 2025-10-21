@@ -1,0 +1,58 @@
+.wrapper{
+    position: absolute;
+    left: 10%;
+    top: 10%;
+    height: 400px;
+    width: 80%;
+    border: 5px solid green;
+    border-radius: 25px;
+    background-color: aquamarine;
+}
+
+.pin{
+    position: absolute;
+    height: 170px;
+    width: 170px;
+    top: 25%;
+    border: 5px solid green;
+    border-radius: 20px;
+    background-color: blue;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+header{
+    position: relative;
+    align-self: center;
+    font-size:400%;
+    text-align: center;
+    top: -40px;
+    font-weight: bolder;
+}
+
+.cardata{
+    position:relative;
+    height: 15%;
+    width: 100%;
+    top: 10%;
+    background-color: beige;
+    border-radius: 5px;
+    text-align: center;
+    font-size: x-large;
+    font-weight: bold;
+    
+}
+
+.home{
+    position: absolute;
+    height: 50px;
+    width: 50px;
+    top: -25px;
+    left: 10px;
+    background-image: url(home.jpg);
+    background-size: contain;
+    border-radius: 100px;
+    border: solid 3px green;
+}
+
+
